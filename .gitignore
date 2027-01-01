@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+
+# MATLAB
+*.asv
+*.m~
+slprj/
+codegen/
+
+# ANSYS and solver outputs
+*.cas
+*.dat
+*.cas.h5
+*.dat.h5
+*.wbpj
+*.mechdb
+*.rst
+*.rth
+*.out
+*.log
+*.trn
+*.jou
+*.msh
+*.msh.h5
+
+# CAD and large generated files (track selected exports intentionally)
+*.SLDPRT
+*.SLDASM
+*.SLDDRW
+*.step
+*.stp
+*.iges
+*.igs
+
+# General
+.DS_Store
+Thumbs.db
